@@ -1,0 +1,942 @@
+\documentclass[letterpaper,10.5pt]{article}
+
+%A Few Useful Packages
+\usepackage{marvosym}
+\usepackage{enumitem}
+\usepackage{fontspec} 					%for loading fonts
+\usepackage{xunicode,xltxtra,url,parskip} 	%other packages for formatting
+\RequirePackage{color,graphicx}
+\usepackage{amssymb}
+\usepackage[usenames,dvipsnames]{xcolor}
+% \usepackage[big]{layaureo} 				%better formatting of the A4 page
+% an alternative to Layaureo can be ** \usepackage{fullpage} **
+%\usepackage{superlongtable} 				%for Grades
+
+\usepackage{fullpage}
+\usepackage{titlesec}					%custom \section
+\usepackage{longtable}
+\usepackage{needspace}
+\setlength{\LTpre}{3pt}
+\setlength{\LTpost}{3pt}
+\usepackage{enumitem}
+
+%Setup hyperref package, and colours for links
+\usepackage{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour, linkcolor=linkcolour}
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\pagestyle{fancy}
+% \fancyheadoffset{2cm}
+
+\fancyhf{}
+\fancypagestyle{plain}{\renewcommand{\headrulewidth}{0pt}
+\fancyhead[]{}
+\cfoot{Page \thepage \hspace{1pt} of \pageref{LastPage}\\\vspace{0.2cm}Homepage: \href{https://antanij.github.io/}{antanij.github.io}}}
+
+\renewcommand{\headrulewidth}{0pt}
+% \fancyhead[CE,CO]{CV -- Jyot Antani}
+\cfoot{Page \thepage \hspace{1pt} of \pageref{LastPage}\\\vspace{0.2cm}Homepage:  \href{https://antanij.github.io/}{antanij.github.io}}
+
+\makeatletter
+\renewcommand\footnotesize{\@setfontsize\footnotesize{9.5}{12}}
+\makeatother
+
+%FONTS
+\defaultfontfeatures{Mapping=tex-text}
+%\setmainfont[SmallCapsFont = Fontin SmallCaps]{Fontin}
+%%% modified for Karol Kozioł for ShareLaTeX use
+\setmainfont{Arial}
+% Windows Arial has real small caps (Overleaf's Arial does not); keep the Overleaf look by disabling small caps
+\renewcommand{\scdefault}{n} % small caps -> upright everywhere
+% \setmainfont[
+% SmallCapsFont = Fontin-SmallCaps.otf,
+% BoldFont = Fontin-Bold.otf,
+% ItalicFont = Fontin-Italic.otf
+% ]
+% {Fontin.otf}
+% \usepackage{mathptmx}
+% \usepackage{times}
+
+\usepackage[
+  letterpaper,
+  left=0.7in,
+  right=0.7in,
+  top=0.6in,
+  bottom=0.8in,
+  headsep=0.2in,
+  footskip=0.35in
+]{geometry}
+
+%%%
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{7pt}{9pt} % was {3pt}{3pt} on Overleaf's older TeX; adjusted to match its spacing
+%Tweak a bit the top margin
+% \addtolength{\voffset}{-0.5cm}
+% \addtolength{\hoffset}{-1.75cm}
+% \addtolength{\textwidth}{3cm}
+
+%Italian hyphenation for the word: ''corporations''
+\hyphenation{im-pre-se}
+
+%-------------WATERMARK TEST [**not part of a CV**]---------------
+\usepackage[absolute]{textpos}
+
+\setlength{\TPHorizModule}{30mm}
+\setlength{\TPVertModule}{\TPHorizModule}
+\textblockorigin{2mm}{0.65\paperheight}
+\setlength{\parindent}{0pt}
+
+
+%--------------------BEGIN DOCUMENT----------------------
+\begin{document}
+\begin{textblock}{5}(2,-6)
+    \raggedleft\footnotesize\textit{Last updated: \today}
+\end{textblock}
+\thispagestyle{plain}
+%WATERMARK TEST [**not part of a CV**]---------------
+%\font\wm=''Baskerville:color=787878'' at 8pt
+%\font\wmweb=''Baskerville:color=FF1493'' at 8pt
+%{\wm 
+%	\begin{textblock}{1}(0,0)
+%		\rotatebox{-90}{\parbox{500mm}{
+%			Typeset by Alessandro Plasmati with \XeTeX\  \today\ for 
+%			{\wmweb \href{http://www.aleplasmati.comuv.com}{aleplasmati.comuv.com}}
+%		}
+%	}
+%	\end{textblock}
+%}
+
+%\pagestyle{empty} % non-numbered pages
+
+\font\fb=''[cmr10]'' %for use with \LaTeX command
+
+
+
+%--------------------TITLE-------------
+\par{\centering
+		{\Huge Jyot \textsc{Antani, PhD}}\\
+	\href{mailto:jyot.antani@yale.edu}{jyot.antani@yale.edu}  \textbullet \space \href{@antanij.bsky.social}{@antanij.bsky.social} \textbullet \space \href{https://scholar.google.com/citations?user=3S_V-uoAAAAJ}{Google Scholar Link} \space \smallskip\par
+
+% \textsc{\textbf{Expertise}:} Optical Microscopy, Single Particle Tracking, Microbial Biophysics,\\ Phage-Bacteria Interactions, Phage Therapy, Phage Technology\\
+
+	
+\textsc{\textbf{Expertise}:} Biophysics, Microbiology, Virology, Optical Microscopy, Biotechnology, Bacteriophage Therapy
+
+
+}
+
+
+%--------------------SECTIONS-----------------------------------
+% \vspace{-0.15cm}
+
+\section{Education}
+ 
+\begin{longtable}{r|p{16.5cm}}
+
+\textsc{2022} & \href{https://www.mbl.edu/education/advanced-research-training-courses/course-offerings/optical-microscopy-imaging-biomedical-sciences}{Optical Microscopy \& Imaging in the Biomedical Sciences (OMIBS), Woods Hole (US)}\\
+& Highly selective advanced light microscopy course at the Marine Biological Laboratory\vspace{-0.25cm}\\
+
+\multicolumn{2}{c}{}\\
+
+\textsc{2021}  & Doctor of Philosophy (Ph.D.), Department of Chemical Engineering, Texas A\&M University (US)\\
+& Dissertation: \href{https://oaktrust.library.tamu.edu/handle/1969.1/195225}{Sensory Functions of the Bacterial Flagellar Motor}\vspace{-0.25cm}\\
+
+
+\multicolumn{2}{c}{}\\
+
+\textsc{2016}- & Bachelor of Technology  with Honours in \textsc{Chemical Engineering}\\ % \hfill GPA: 8.26/10\\ 
+& Indian Institute of Technology Bombay (IIT Bombay), Mumbai (India)\vspace{-0.25cm}
+\end{longtable}
+
+% \vspace{-0.1cm}
+% \section{Patent}
+
+% \begin{longtable}{r|p{16.5cm}}
+% & Vertical Substrate Mount for Z-axis Imaging. U.S. Provisional Pat. Ser. No. 63/040,800, filed Jun 18, 2020.
+% \end{longtable}
+
+\vspace{-0.15cm}
+
+
+\section{Key Research Experience}
+
+\begin{longtable}{r|p{15.8cm}}
+
+
+\textsc{Jun 2021-}& \textbf{Yale University, New Haven, CT (US)}  \\
+\emph{Now} & \textbf{Associate Research Scientist (2025-\textit{Now}); \hspace{0.1cm} Postdoctoral Associate (Jun 2021 - Mar 2025)} \\
+&\href{http://turnerlab.yale.edu/}{Paul Turner Lab}. Department of Ecology and Evolutionary Biology; \href{https://qbio.yale.edu/}{Quantitative Biology Institute}; \href{http://phage.yale.edu/}{\mbox{Center for Phage Biology \& Therapy}}\\
+&\footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Founded and led the Center’s biophysics/visualization effort; developed single-particle microscopy to measure interactions between individual viral particles and host cells (\href{https://doi.org/10.1073/pnas.2410905121}{Antani\textsuperscript{\Letter} et al. 2024 \textit{PNAS}}, Patent)
+\item Conducted experimental evolution to determine how single-cell motility trait distributions shift under selection by a flagellum-binding phage (\href{https://www.biorxiv.org/content/10.1101/2025.05.06.652435v4}{Antani\textsuperscript{\Letter} et al., \textit{bioRxiv}}, In review at \textit{PLOS Pathogens})
+\item Advanced evolution-informed phage therapy strategies targeting multi-drug-resistant bacterial infections (\href{https://doi.org/10.1146/annurev-virology-012423-110530}{Oromí-Bosch*, \mbox{Antani*}, \& Turner 2023 \textit{Annu Rev Virol}}; \href{https://doi.org/10.1038/s44298-026-00187-4}{Antani\textsuperscript{\Letter} \& Turner 2026 \textit{npj Viruses}}; \href{http://dx.doi.org/10.1073/pnas.2525963123}{Sikkema et al. 2026 \textit{PNAS}}; ...) \hspace{0.2 cm} * equal contribution
+ \end{itemize}
+ }\\
+
+& \textbf{Associate Research Scientist (September 2026-\textit{Now})}\\
+&\href{https://bewersdorflab.yale.edu/}{Joerg Bewersdorf Lab}. Department of Cell Biology\\
+&\footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Collaborating with cell biologists to analyze multimodal (confocal + super-resolution) optical microscopy datasets including FLASH-PAINT and expansion microscopy
+\item Gaining hands-on optical path building, experiment, and analysis experience with Orientation-Independent Differential Interference Contrast (OI-DIC) imaging
+\end{itemize}
+ 
+ }\vspace{-0.5cm}\\\multicolumn{2}{c}{}\\
+
+
+
+\textsc{Aug 2016-}& \textbf{Texas A\&M University, College Station, TX (US)}\\
+\emph{May 2021} & \href{https://pushkarlelelab.org/}{Pushkar Lele Lab}, Department of Chemical Engineering\\
+&\footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Determined how mechanical load/force regulates chemotactic signaling at the bacterial flagellar motor using phase-contrast, dark-field, and TIRF imaging and optical tweezers (\href{https://doi.org/10.1038/s41467-021-25774-2}{Antani et al. 2021 \textit{Nat Commun}})
+\item Developed a microscopy-based assay to measure chemotactic activity and swimming statistics in
+\textit{H. pylori}, the gastric carcinogen (\href{https://doi.org/10.7554/eLife.63936}{Antani et al. 2021 \textit{eLife}})
+\item Design and development of experimental and analytical framework (\href{https://doi.org/10.1111/jmi.12965}{Katiyar*, Antani* et al. 2021 \textit{J Microsc}})
+ \end{itemize}\vspace{-0.4cm}
+ 
+ \end{longtable}
+
+% \vspace{-0.15cm}
+
+\section{Academic Appointments}
+ 
+\begin{longtable}{r|p{15.8cm}}
+2025-2028 & \href{https://journals.asm.org/journal/msystems/board-editors}{\textbf{Associate Editor, \textit{mSystems}}} -- ASM (American Society for Microbiology)'s systems biology journal\\
+2023-\textit{Now} & \href{https://www.mbl.edu/education/advanced-research-training-courses/course-offerings/optical-microscopy-imaging-biomedical-sciences/course-faculty-and-lecturers}{Research facilitator (instructor), Optical Microscopy summer course \textbf{OMIBS}}, Woods Hole, MA (US) \\
+% 2025-\textit{Now} & \href{https://www.journaloflifesciences.org/editorial-board}{Executive Editor, Journal of Life Sciences}\\
+% 2024-2026 & \href{https://faseb.onlinelibrary.wiley.com/hub/journal/15306860/homepage/editorial-board}{Early Career Editorial Board Member, \textit{The FASEB Journal}}
+\end{longtable}
+
+% \vspace{-0.2cm}
+
+
+
+
+% \vspace{-0.2cm}
+
+\section{Invited Talks/Seminars}
+%  \vspace{0.1cm}
+\begin{longtable}{r|p{15.8cm}}
+Jun 2026 & American Society for Microbiology Annual Microbe Meeting 2026, Washington DC (US). \textit{Advanced Optical Microscopy Approaches for Quantifying Microbial Spatial Organization and Dynamics.}\\
+Jan 2026 & American Society for Microbiology Connecticut Valley Branch Meeting. \textit{Multi-dimensional Measurements of Phage-Bacteria Interactions}\\
+Nov 2023 & Departmental Seminar, Chemical Engineering, Indian Institute of Technology Bombay (India). \href{https://www.che.iitb.ac.in/old/event/jyot-antanis-talk}{\textit{Microbial Tresure Hunt: How Bacteria and Viruses Find their Haven}}.\\
+% Mar 2023 & Physics of phage adsorption to bacterial surface. HHMI EPI Meeting, University of California San Diego (US)\\
+Oct 2021 & Howard Berg Lab, Harvard U (US). \textit{Force-regulation of CheY-P-binding to the flagellar motor.}\\
+
+% \multicolumn{2}{c}{}\\
+% \vspace{-0.5cm}
+
+\end{longtable}
+
+
+
+\section{Patent}
+\begin{longtable}{r|p{17.3cm}}
+&  Turner PE, \underline{Antani JD}, Emonet T. Methods of high-throughput quantification of virus particle attachment. Yale University Patent Application (2025) PCT/US25/49613.
+\end{longtable}
+
+
+% \vspace{-0.2cm}
+
+
+\section{Publications \hspace{0.3cm}\footnotesize{* equal contribution} \hspace{0.5cm}\footnotesize{\Letter \hspace{0.05cm} corresponding authorship} \hfill \href{https://scholar.google.com/citations?user=3S_V-uoAAAAJ}{\footnotesize{Full list on Google Scholar (Link)}}}
+% \\ \vspace{-0.25cm}
+\begin{longtable}{r|p{17.3cm}}
+
+& \underline{Antani JD\textsuperscript{\Letter}}, Ward T, Emonet T, Turner PE (2024) High-throughput quantification of virus particle attachment to host bacterial cells. \textit{PNAS, USA}. \href{https://doi.org/10.1073/pnas.2410905121}{doi: 10.1073/pnas.2410905121} \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& \underline{Antani JD\textsuperscript{\Letter}}, Theroux A, Avgidis F, Scharf B, Emonet T, Turner PE. Flagellotropic bacteriophage selects for evolutionary remodeling of cell motility and chemotaxis in \textit{Escherichia coli}. \textit{bioRxiv}. \href{https://www.biorxiv.org/content/10.1101/2025.05.06.652435v4}{doi:10.1101/2025.05.06.652435} In revision at \textit{PLOS Pathogens}.\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& Oromí-Bosch A*, \underline{Antani JD*}, Turner PE (2023) Developing phage therapy that overcomes the evolution of bacterial resistance. \emph{Annu Rev Virology}. \href{https://doi.org/10.1146/annurev-virology-012423-110530}{doi: 10.1146/annurev-virology-012423-110530}\vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& \underline{Antani JD\textsuperscript{\Letter}}, Turner PE (2026) Rage Against the Mean: A Perspective on Measuring Fitness of Individual Phage Particles. \textit{npj Viruses}. \href{https://doi.org/10.1038/s44298-026-00187-4}{doi:10.1038/s44298-026-00187-4}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& \underline{Antani JD}, Gupta R, Lee AH, Rhee KY, Manson MD, Lele PP (2021) Mechanosensitive recruitment of stator units promotes binding of the response regulator CheY-P to the flagellar motor. \emph{Nature Communications}. \href{https://doi.org/10.1038/s41467-021-25774-2}{doi: 10.1038/s41467-021-25774-2} \vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& \underline{Antani JD}, Sumali AX, Lele TP, Lele PP (2021) Asymmetric random walks reveal that the chemotaxis network modulates flagellar rotational bias in \emph{Helicobacter pylori}. \emph{eLife}. \href{https://doi.org/10.7554/eLife.63936}{doi: 10.7554/eLife.63936}\\%\vspace{-0.2cm} \multicolumn{2}{c}{}\\
+& \footnotesize{\textit{This work helped secure an R01 research grant totaling over \$1.3 million from the National Institute of General Medical Sciences, National Institute of Health. \href{https://www.eurekalert.org/news-releases/945164}{https://www.eurekalert.org/news-releases/945164}}}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& Sikkema A, ..., \underline{Antani JD} et al.  (2026) A fully synthetic Golden Gate Assembly system for engineering a \textit{Pseudomonas aeruginosa} phiKMV-like phage. \textit{PNAS, USA}. \href{http://dx.doi.org/10.1073/pnas.2525963123}{doi:10.1073/pnas.2525963123}\\ & \footnotesize{\textit{A collaborative synthetic biology project with New England Biolabs, a leading biotechnology company.} \vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Katiyar A*, \underline{Antani JD*}, McKee BP, Gupta R, Lele PP, Lele TP (2021) A method for direct imaging of x-z cross-sections of fluorescent samples. \emph{Journal of Microscopy}. \href{https://doi.org/10.1111/jmi.12965}{doi: 10.1111/jmi.12965}\vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Wong GCL, \underline{Antani JD}, et al. (2021) Roadmap on emerging concepts in the physical biology of bacterial biofilms: from surface sensing to community formation. \textit{Physical Biology}. \href{https://doi.org/10.1088/1478-3975/abdc0e}{doi: 10.1088/1478-3975/abdc0e} \vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Hernandez CA, ..., \underline{Antani JD}, Turner PE (2026) Prophage activity shapes the thermal ecology and evolution of a marine bacterial host. bioRxiv. \href{https://doi.org/10.64898/2026.02.19.706829}{doi: 10.64898/2026.02.19.706829}. In revision at \textit{PNAS}. \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+% \footnotesize{Performed Ngative-stain EM for this work.}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& Nassereddine A,..., \underline{Antani JD},..., King MC, Horsley V (2026) SUN2 mediates epigenetic remodeling to drive mechanotransduction during skin fibrosis. \textit{bioRxiv}. \href{https://doi.org/10.64898/2026.03.19.712957}{doi: 10.64898/2026.03.19.712957}. In revision, \textit{J Clin Invest}.\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& \underline{Antani JD}, Shaji A, Gupta R, Lele PP (2024) Reassessing the standard chemotaxis framework for understanding biased migration in \textit{Helicobacter pylori}. \textit{Annu Rev Chem Biomol Eng}. \href{https://doi.org/10.1146/annurev-chembioeng-100722-114625}{doi: 10.1146/annurev-chembioeng-100722-114625}\vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Katiyar A, Zhang J, \underline{Antani JD},..., Lele TP (2022) The Nucleus Bypasses Obstacles by Deforming Like a Drop with Surface Tension Mediated by Lamin A/C. \textit{Advanced Science}. \href{https://doi.org/10.1002/advs.202201248}{doi: 10.1002/advs.202201248}\vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Ford KM, \underline{Antani JD}, Nagarajan A, Johnson MM, Lele PP (2018) Switching and torque generation in swarming cells of \textit{E. coli.} \emph{Frontiers in Microbiology}, 9, 2197. \href{http://doi.org/10.3389/fmicb.2018.02197}{doi: 10.3389/fmicb.2018.02197}\\%\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+
+
+\end{longtable}
+
+
+\vspace{0.1cm}
+\textbf{Pre-prints (published, yet to be peer-reviewed)}
+
+\begin{longtable}{r|p{17.3cm}}
+
+& Müller DM,..., \underline{Antani JD},..., Bollyky PL (2024) Bacterial receptors but not anti-phage defence mechanisms determine host range for a pair of \textit{Pseudomonas aeruginosa} Lytic Phages. \textit{bioRxiv}. \href{https://www.biorxiv.org/content/10.1101/2024.04.30.591980v2}{doi: 10.1101/2024.04.30.591980v2} \vspace{-0.2cm}\multicolumn{2}{c}{} \\
+
+& Kanhirun N,..., \underline{Antani JD},..., Pride DT (2024) Identification of a large cohort of \textit{Enterobacter} jumbo phages with broad host ranges across pathogenic Gammaproteobacteria. \textit{bioRxiv}. \href{https://www.biorxiv.org/content/10.1101/2024.10.29.620934}{doi: 10.1101/2024.10.29.620934}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\end{longtable}
+
+\vspace{-0.3cm}
+
+\needspace{4\baselineskip} % keep heading with its first entry
+\textbf{Publications in preparation}
+
+\begin{longtable}{r|p{17.3cm}}
+
+& Targ B, Turner PE, \underline{Antani JD\textsuperscript{\Letter}}. CPFUcounter: An open-source app for counting bacterial colonies/viral plaques.\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& \underline{Antani JD\textsuperscript{\Letter}}, Williams A, An A, Turner PE. Multiscale measurements of interactions between jumbo phages and \textit{Pseudomonas aeruginosa} patient isolates. \textit{Presented at \href{https://www.iasusa.org/events/on-demand-2025-bacteriophage-conference/}{IAS-USA Conference on Bacteriophages, Washington DC, Oct 2025}}\vspace{-0.2cm} \multicolumn{2}{c}{}\\
+
+& Davidson M, ..., \underline{Antani JD}, et al. Phage selection of \textit{Salmonella} Typhimurium results in cellulose synthesis mutants. Presented at American Society of Microbiology's 2025 annual meeting in Los Angeles, CA (USA). \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+% \footnotesize{Performed Ngative-stain EM for this work.}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+& Arenas-Castro H, \underline{Antani JD}, et al. Patterns of post-pollination prezygotic isolation in monkeyflowers.\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+% & Mould D, \underline{Antani JD}, et al., Turner PE. Physiology of \textit{Pseudomonas aeruginosa} infection by phage TIVP-H6.\vspace{-0.1cm}\multicolumn{2}{c}{}\\
+
+% & Blanc A, Cobian Guemes A, \underline{Antani JD}, et al., Pride D.  Jumbo phage infection of \textit{Pseudomonas aeruginosa} is modulated by the chemical environment.\vspace{-0.1cm}\multicolumn{2}{c}{}\\
+
+\end{longtable}
+
+\vspace{-0.5cm}
+
+
+\section{Selected Peer Reviews \footnotesize{(Independent, 80+ total)} \hfill \href{http://www.webofscience.com/wos/author/record/ABD-2323-2021}{\footnotesize{Full list on WebOfScience (Link)}}}
+
+\begin{longtable}{p{6cm}p{4cm}p{7cm}}
+\textit{Microbiology Spectrum (22)} & \textit{Physical Biology (4)} & \textit{Applied \& Environmental Microbiology (7)} \\
+\textit{Nature Microbiology (1)} & \textit{PLoS One (4)} &\\
+
+\end{longtable}
+
+\vspace{-0.1cm}
+
+
+
+
+
+\vspace{-0.1cm} % tightened to fit page 3
+\section{Honors \& Awards}
+ 
+\begin{longtable}{r|p{16cm}}
+2026 & Yale's nominee for \href{https://blavatnikawards.org/awards/regional-awards/}{Blavatnik Regional Award}\\ 
+2025 & \href{https://asm.org/travel-award/peggy-cotter-travel-awards-early-career-branch-mem}{Peggy Cotter Award}, American Society for Microbiology\\
+2025 & New Investigator Scholarship, \href{https://www.iasusa.org/events/on-demand-2025-bacteriophage-conference/}{International Antiviral Society--USA Conference on Bacteriophages: Biology, Dynamics, and Therapeutics} \\
+2023 & \href{https://twitter.com/JournalSpectrum/status/1707019641623552495}{Top Reviewer 2023}, \href{https://journals.asm.org/journal/spectrum}{\textit{Microbiology Spectrum--}} an American Society for Microbiology (ASM) Journal\\
+2023 & Best Poster Presentation Award, \href{https://ypa.yale.edu/postdoc-symposium}{Yale Postdoctoral Association Annual Symposium 2023}\\
+2022 & \href{https://www.mbl.edu/education/advanced-research-training-courses/mbl-alumni-rocs/2022-23-alumni-rocs-awarded-projects}{MBL Alumni ROCS (Regional Outreach and Communication in STEM) Grant}\\
+2022 & \href{https://www.bioimagingnorthamerica.org/}{BioImaging North America (BINA)} Professional Development Award - \href{https://chanzuckerberg.com/}{Chan Zuckerberg Initiative}\\
+2022 & \href{https://www.histochemicalsociety.org/}{Histochemical Society (HCS)} Travel Award\\
+2020 & CIRTL Associate Certificate, Center for the Integration of Research, Teaching, and Learning\\
+2015 & Best Poster Award, \href{https://www.altex.org/index.php/altex/article/view/147}{\textit{AMAT} seminar}, Mumbai (India)\\
+2015 & Undergraduate Research Award URA01, IIT Bombay\\
+2012 & All India Rank 1427 in Joint Entrance Examination for engineering, among 479,651 participants\\
+% 2011 & \textit{B.A. in Music} with training in Indian classical vocals\\
+2008 & National Talent Search Scholarship, NCERT, India\\
+\end{longtable}
+
+
+% \vspace{-0.1cm}
+
+
+
+\vspace{-0.1cm} % tightened to fit page 3
+\section{Grant-Writing (Submitted, pending)}
+%  \vspace{0.1cm}
+\begin{longtable}{r|p{15.7cm}}
+\multicolumn{2}{l}{Experience writing diverse multi-disciplinary grants with variable focus on imaging, for instance:}\vspace{0.1cm}\\
+NIH R01 & Stephen I. Katz Early Stage Investigator Research Project Grant (NIBIB / NIAID): \textit{A Generalizable Single-Particle Platform for Viral Entry Biophysics and Phage-based Gene Delivery in Mammalian Cells}\\
+NIH R21 & Exploratory/Developmental Bioengineering Research Grants (NCI): \textit{Programmable Synthetic Bacteriophage Vehicles for Targeted Cancer Therapeutic Cargo Delivery}\\
+DARPA & Biological Technologies Office: \textit{High-Throughput Single-Virion Entry-to-Fate Microscopy for Rapid Host/Pathogen Compatibility Profiling}\\
+NSF & DBIO Evolutionary Processes: \textit{Convergence and constraints in the evolution of bacterial interactions with flagella-specific phages}\\
+DOE & Genesis mission:\textit{Predicting Phage-Bacteria Interactions Across Biological Scales Using Generative AI}\\
+Foundation & Alfred P Sloan Foundation: \textit{Adaptive evolution under predation as a quantifiable signature of life: convergence and constraints in bacterial responses to motility-targeting phages}\\
+\end{longtable}
+
+% \vspace{-0.15cm}
+
+\vspace{-0.1cm} % tightened to fit page 3
+\section{Key Conference Presentations}
+
+\begin{longtable}{r|p{15.8cm}}
+
+\multicolumn{2}{l}{\underline{Antani JD}, Williams A, An A, Turner PE. Jumbo Phages effectively kill patient isolates despite slow attachment.}\vspace{0.1cm}\\
+Oct 2025 & \href{}{Conference on Bacteriophages, International Antiviral Society, Washington, DC (US)}\\
+Jun 2025 & \href{https://www.abstractsonline.com/pp8/#!/20974/presentation/2262}{\textit{Microbe}- Annual meeting of the  American Society for Microbiology, Los Angeles (US)}\\
+Apr 2025 & ASM Joint Branch Meeting, New England \& Connecticut Valley Branches (US)\\
+Apr 2025 & Emerging Pathogens Initiative Meeting, Howard Hughes Medical Institute (US)
+\vspace{-0.4cm}\multicolumn{2}{c}{}\\
+
+\multicolumn{2}{l}{\underline{Antani JD}, Ward TJ, Emonet T, Turner PE. Quantitative biology of bacterial virus attachment to host surfaces.}\vspace{0.1cm}\\
+
+Mar 2024 & \href{https://meetings.aps.org/Meeting/MAR24/Session/T55.4}{American Physical Society March Meeting 2024}, Minneapolis (US)\\
+Jan 2024 & \href{https://pcts.princeton.edu/events/2024/bacteria-versus-phage-main-event}{Bacteria versus Phage: the Main Event}, Princeton Center for Theoretical Science Workshop, Princeton University (US)\\
+Jun 2023 & \href{https://www.abstractsonline.com/pp8/#!/10789/presentation/6241}{\textit{Microbe}- Annual meeting of the  American Society for Microbiology, Houston (US)}\\
+May 2023 & Yale Postdoctoral Association Symposium, Yale University, New Haven (US)\\
+Sep 2022 & Annual Microbiology Retreat, Yale University, New Haven (US)\\
+Jun 2022 & \href{https://www.abstractsonline.com/pp8/#!/10522/presentation/3854}{\textit{Microbe}- Annual meeting of the  American Society for Microbiology, Washington, DC (US)}
+\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\multicolumn{2}{l}{\underline{Antani JD},Theroux A, Emonet T, Turner PE. Bacterial Evolution of Resistance To A Flagellotropic Phage.}\vspace{0.1cm}\\
+Sep 2023 & Annual Microbiology Retreat, Yale University, New Haven (US)\\
+Jun 2023 & \href{https://www.abstractsonline.com/pp8/#!/10789/presentation/2427}{\textit{Microbe}- Annual meeting of the  American Society for Microbiology, Houston (US)}\\
+Jun 2022 & \href{https://www.abstractsonline.com/pp8/#!/10522/presentation/4208}{\textit{Microbe}- Annual meeting of the  American Socierty for Microbiology, Washington, DC (US)}
+\vspace{-0.5cm}\multicolumn{2}{c}{}\\
+
+
+\multicolumn{2}{l}{\underline{Antani JD}, Lele PP. Modulation of chemotactic signaling in bacteria by mechanical forces.}\vspace{0.1cm}\\
+Mar 2019 & ChEGSA Annual Symposium, Texas A\&M University, College Station (US)\\
+Oct 2018 & \href{https://proceedings.aiche.org/conferences/aiche-annual-meeting/2018/proceeding/paper/190am-modulation-ultrasensitive-signaling-bacteria-mechanical-forces}{American Institue of Chemical Engineers (AIChE) Annual Meeting, Pittsburgh (US)}\\
+Dec 2017 & Texas Branch of American Society for Microbiology, 2017 Fall Meeting, College Station (US).
+\multicolumn{2}{c}{}\\
+
+\multicolumn{2}{l}{\underline{Antani JD}, Lele PP. Asymmetric Swimming and Chemotaxis in \textit{Helicobacter pylori}.}\vspace{0.1cm}\\
+Jan 2021 & \href{https://www.blastmeetings.org/past-conferences}{Bacterial Locomotion And Signal Transduction (BLAST) XVI Meeting, Zoom (online)}\\
+Feb 2020 & \href{https://biophysics.cld.bz/Biophysical-Society-2020-Annual-Meeting/75/}{Biophysical Society (BPS) Annual Meeting, San Diego (US)}\\
+Jan 2019 & \href{https://www.blastmeetings.org/past-conferences}{Bacterial Locomotion And Signal Transduction (BLAST) XV Meeting, New Orleans (US)}\vspace{-0.4cm}\multicolumn{2}{c}{}\\
+
+\multicolumn{2}{l}{\underline{Antani JD}, Venkatesh KV. Analysis of Glucose Homeostasis in Humans.}\vspace{0.1cm}\\
+Nov 2015 & \href{https://www.altex.org/index.php/altex/article/view/147}{Futuristic Approach for Alternatives to Animal Testing}, \href{http://www.cefipra.org/}{CEFIPRA} seminar, Mumbai (India)\\
+\end{longtable}
+
+
+% \vspace{-0.1cm}
+
+
+\section{Media mentions}
+\vspace{-0.1cm}
+\begin{itemize}
+
+\item \href{https://timesofindia.indiatimes.com/city/ahmedabad/amdavadi-scientist-at-yale-aims-to-combat-amr-bacteria-using-viruses/articleshow/121554936.cms}{Times of India -- Amdavadi scientist at Yale aims to combat AMR bacteria using viruses} \vspace{-0.2cm}
+
+\item \href{https://news.yale.edu/2025/04/15/new-tool-offers-insights-virus-cell-interactions}{YaleNews -- New tool offers insights into virus-cell interactions} \vspace{-0.2cm}
+
+\item \href{https://phys.org/news/2025-04-fluorescence-microscopy-tracks-phage-bacteria.html}{Phys.org -- Fluorescence microscopy tracks phage attachment to bacteria in real time} \vspace{-0.2cm}
+
+\item \href{https://asm.org/Magazine/2023/Spring/Friends-Foes-Microbial-Interactions-Infections}{ASM Microcosm magazine -- Friends and Foes: Microbial Interactions and Infection}\vspace{-0.2cm}
+
+\item \href{https://stories.tamu.edu/news/2021/09/15/to-colonize-different-environments-bacteria-precisely-tune-their-nanomotors/}{Texas A\&M Stories -- To Colonize Different Environments, Bacteria Precisely Tune Their Nanomotors} \vspace{-0.2cm}
+
+\item \href{https://phys.org/news/2021-02-approach-carcinogenic-bacteria.html}{Phys.org -- A novel approach to determine how carcinogenic bacteria find their targets} \vspace{-0.2cm}
+
+\item \href{https://stories.tamu.edu/news/2021/02/08/a-novel-approach-to-determine-how-carcinogenic-bacteria-find-their-targets/}{Texas A\&M Stories -- A Novel Approach To Determine How Carcinogenic Bacteria Find Their Targets}\vspace{-0.2cm}
+
+\item \href{https://antanij.github.io/media/DivyaBhaskar_Antani_2025.pdf}{2000-word profile feature in \textit{Divya Bhaskar}, a leading Gujarati-language newspaper, highlighting scientific career following an in-depth interview.} \vspace{-0.2cm}
+
+\end{itemize}
+
+
+
+\vspace{0.2cm}
+
+
+
+\section{Technical Skills}
+ 
+\begin{longtable}{p{6.4cm}p{4.0cm}p{8.1cm}}
+Bacteria, Mammalian cell, Virus Culturing & Assay Development & Optical Microscopy: advanced expertise\\
+Perfusion \& Thermal Control Experiments & Microfluidics Experiments &  Image Analysis Automation\\
+Genome Analysis/Bioinformatics & Prototyping \& 3D-printing & Single Particle Tracking\\
+Electron Microscopy (Negative-stain) & qPCR, Genome editing 
+\end{longtable}
+
+
+
+
+\vspace{0.2cm}
+
+
+
+\section{Computational Skills}
+ 
+\begin{longtable}{rp{13.5cm}}
+Image Processing \& Analysis:& MATLAB, Python, ImageJ -- \{Highlights: particle-tracking; segmentation\}\\
+Genetic Analysis:& Molecular Biology \{SnapGene, Benchling\}, Bioinformatics\\
+Design \& Development:& SolidWorks, AutoCAD, LabVIEW, \\
+Simulation Packages:& ANSYS Fluent, Aspen Plus, OpenFOAM, COMSOL, CHARMM, VMD\\
+Programming:& MATLAB, Python, C, C++, Fortran, HTML\\
+% Publishing:& {\fb \LaTeX}, Microsoft Office, Igor Pro\\
+\end{longtable}
+
+% \vspace{0.1cm}
+% Special mention: \textbf{Yale Biotech Club Datathon 2022}
+% \vspace{0.15cm}
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Performed analysis on single-cell RNAseq data from patients of Colorectal Cancer and Inflammatory Bowel Disease
+% \item Used \href{https://scanpy.readthedocs.io/en/stable/}{scanpy} to study the variability in expression of various genes and identify marker genes associated with the two diseases
+% \end{itemize}\vspace{-0.1cm}
+}
+
+
+% \vspace{-0.1cm}
+
+
+
+
+% \section{Current and Doctoral Research}
+ 
+
+% \begin{longtable}{r|p{15.8cm}}
+
+
+
+% \textsc{May 2021-} & Postdoctoral/current Research: \textbf{Host-virus Interaction Biophysics in Microbes}\\
+% \textsc{Now} & \textit{\textbf{Evolution of target search by bacteriophages on host bacterial surfaces}}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Established a protocol for labeling phages (the viruses of bacteria) with a lysine-binding fluorescent dye
+% \item Visualizing labeled phage (bacterial virus) particles attaching to host cells, through epifluorescence and HILO microscopy
+% \item Set up MATLAB-based statistical analysis of single phage trajectories to quantify attachment dynamics
+% \item Employed Bayesian inference to estimate the diffusive states of phage particles from single trajectories 
+% \item Developed a quick high-throughput assay to quantify phage adsorption, applicable for emergency phage therapy
+% \item Compared the attachment dynamics of ancestral and coevolved phage-host pairs
+% \item Expanded this approach to mammalian viruses targeting mammalian cells
+
+% \end{itemize}\vspace{-0.1cm}
+% }\\ 
+
+% % & \textit{Development of phage therapy against gastric cancer agent \textit{Helicobacter pylori}}\\
+% % & \footnotesize{
+
+% % \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% % \item Devising a method to isolate novel phages that infect \textit{H. pylori}, a human pathogen
+% % \item Screening gastric biopsy samples as well as animal and human waste for \textit{H. pylori} phages 
+% % \end{itemize}\vspace{-0.1cm}
+% % }\\
+
+
+% & \textit{\textbf{Evolution of resistance in \textit{E. coli} against a flagellotropic phage}}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Evolved mutants resistant against phage $\chi$, a virus that uses rotating bacterial flagella as receptors
+% \item Trained an undergraduate to carry out the experimental evolution protocol, mentored them in writing a successful fellowship application about this project
+% \item Characterized the genotype and phenotype of the evolved mutants to determine the evolutionary consequences
+% % \item Posted a 
+% \end{itemize}
+
+%  }\\
+
+
+
+% & \textit{\textbf{Grant-Writing}}\\
+% & \footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Wrote several fellowship and grant applications to fund the original research projects 
+% \end{itemize}\vspace{-0.2cm}
+% }
+
+
+
+
+
+% % \footnotesize{\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+
+% % \item 
+
+% % \end{itemize}%\vspace{-0.5cm}
+% % }
+% \multicolumn{2}{c}{}\\
+
+% \textsc{Aug 2016-} & Doctoral Thesis: \href{https://hdl.handle.net/1969.1/195225}{Sensory Functions of the Bacterial Flagellar Motor}\\
+% \textsc{May 2021}&\textit{\textbf{Molecular mechanisms of host substrate sensing by bacterial flagellar motors}}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Determined the effect of mechanical forces on chemotactic output of the bacterial flagellar motor, with phase microscopy, optical tweezers, and TIRF imaging
+% \item Developed a biophysical model for the regulation of allosteric interactions by mechanical force
+% \end{itemize}\vspace{-0.1cm}
+% % & Key Publication: \href{https://doi.org/10.1038/s41467-021-25774-2}{Antani et al., \emph{Nature Communications}, 2021}
+% }\\
+
+% & \textit{\textbf{Motility, chemotaxis, and random spread of \textit{Helicobacter pylori}, the carcinogenic pathogen}}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Devised a microscopy-based technique to experimentally determine the chemotactic activity of
+% \textit{H. pylori}
+% \item Studied the biophysical principles governing chemotactic migration by this bacterial species which employs run-reversal motility -- different from the traditionally studied \textit{E. coli}
+ 
+% \end{itemize}\vspace{-0.1cm}
+% % & Key publication:  \href{https://doi.org/10.7554/eLife.63936}{Antani et al., \emph{eLife}, 2021}
+
+
+%  }\\
+
+% & \textit{\textbf{Design and development of experimental and analytical framework}}\\
+% & \footnotesize{
+
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Designed 3D-printed imaging chambers for requirements in microscopy experiments, e.g., perfusion, imaging side-views
+% \item Wrote MATLAB-based image analysis codes for tracking motile bacteria, mammalian cell-nuclei, and fluorophores
+% \end{itemize}\vspace{-0.5cm}
+% }
+ 
+% \end{longtable}
+
+% \vspace{0.3cm}
+
+
+
+
+% \section{Additional Research Experience}
+ 
+
+% \begin{longtable}{r|p{15.8cm}}
+ 
+% \textsc{Jul 2015-} & \textbf{Machine Learning Classification of Glucose Homeostasis in Diabetic and Healthy Individuals}\\
+% \textsc{Feb 2016}&\textit{Venkatesh Lab, Chemical Engineering, IIT Bombay}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Formulated a Hill function-based empirical biochemical model of body glucose concentration following a fixed food-intake, obtained least-squares fits to data acquired from 150+ individuals
+% \item Constructed a classification tree based on fit-parameters using machine learning in MATLAB; established a statistical grouping among Diabetic and Healthy individuals
+%  \end{itemize}\vspace{-0.4cm}
+%  }\multicolumn{2}{c}{} \\
+ 
+% \textsc{May-Jul} & \textbf{A Novel Protocol for Coating Lipid Bilayers onto Silver Nanocubes}\\
+% 2015 &\textit{Hung-Jen Wu Lab, Texas A\&M University}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Established a tip-sonication protocol to make small unilamellar vesicles of lipids 
+% \item Coated the unilamellar vesicles as supported lipid bilayers onto Silver nanocubes
+% \item Employed a Localized Surface Plasmon Resonance-based nanocube sensor to monitor protein binding on lipid bilayers
+% \item Analyzed binding kinetics of GM1 ganglioside with Cholera Toxin Subunit B
+%  \end{itemize}\vspace{-0.4cm}
+% }\multicolumn{2}{c}{} \\
+ 
+% \textsc{May 2014-} & \textbf{Simulation-Design of a Chemical Vapor Deposition Reactor}\\
+% \textsc{Apr 2015}&\textit{Mahesh Tirumkudulu Lab, IIT Bombay}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Simulated fluid flow around a disk, successfully obtained the pressure coefficients observed experimentally in literature. 
+% \item Proposed an unconventional design for uniform coating of parylene polymer onto silicon micro-wafers in a micro-scale Chemical Vapor Deposition reactor. 
+% \item Modeled Parylene flow using ANSYS Fluent, enhanced the proposed design.
+% \end{itemize}\vspace{-0.4cm}
+% }\multicolumn{2}{c}{} \\
+
+% \textsc{Jun 2013} & \textbf{Process Improvement in Jaggery-manufacturing Technology}\\
+% &\textit{Sanjay Mahajani Lab, IIT Bombay}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Studied units for continuous production and recuperation of Jaggery, the traditional non-centrifugal cane sugar
+% \item Analyzed Jaggery samples for acidity, moisture content, water activity, density, sugar content, \& structure (XRD, ESEM)
+% \end{itemize}\vspace{-0.5cm}
+% }
+% \multicolumn{2}{c}{}\\
+
+
+
+% \textsc{Key} & \textbf{Determining Diffusion Coefficient of Microparticles using Particle-Tracking Algorithms}\\
+
+% \textsc{Course} & \hfill \textit{Course: Colloidal Applications and Biomolecular Interactions in Life Science (Spring 2018)}\\ 
+% \textsc{Projects}&\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Employed particle-tracking algorithms in MATLAB to track the Brownian diffusion of submicron-sized particles recorded using phase-contrast microscopy
+% \item Determined the diffusion coefficient of particles by calculating the average mean-squared displacement of an ensemble 
+% \end{itemize}
+% }\\
+
+ 
+ 
+% & \textbf{Proposal: Evolution of Bacterial Flagellum} \hfill \textit{Course: Evolutionary Bioinformatics (Spring 2017)}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Proposed a study involving the comparison of flagellar genome across multiple bacterial species which has potential to aid in obstruction of pathogenic motility
+% \item Carried out BLAST alignment analysis for nucleotide and protein sequences of flagellin (flagellar filament) gene as preliminary results
+% \end{itemize}
+%  }\\
+ 
+% & \textbf{Review: How Deep a Cell Can Sense} \hfill \textit{Course: Cell Mechanics (Spring 2016)}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Carried out a literature survey and reported theoretical, in-vitro, and in-silico studies on quantified investigations about the range of mechanical signaling
+% \end{itemize}
+%  }\\
+ 
+ 
+% & \textbf{On-line Estimation of Concentrations in a Bio-Reactor} \hfill \textit{Course: State Estimation (Fall 2015)}\\
+% &\footnotesize{
+% \begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+% \item Generated true states from a model based on substrate uptake, phosphorus repression, and effect of seed culture on glyco-peptide antibiotic production 
+% \item Implemented the Simple, Extended, and Unscented versions of the Kalman Filter to estimate the concentrations
+% \end{itemize}
+%  } \vspace{-0.3cm}
+
+% \end{longtable}
+
+% \vspace{-0.2cm}
+
+\section{Teaching \& Mentoring Experience}
+
+
+\textbf{Guest Lecturer}
+\begin{longtable}{r|p{15.8cm}}
+\textsc{Fall 2026} & Quinninpiac University, Virology Course. Instructor of record: \href{https://www.qu.edu/faculty-and-staff/nicole-bracci/}{Nicole Bracci, Ph.D.}
+\end{longtable}
+\vspace{-0.2cm}
+\textbf{Teaching Assistant} at Texas A\&M Chemical Engineering
+\begin{longtable}{r|p{15.8cm}}
+\textsc{Spring 2019} & Heat Transfer Operations\\ 
+\textsc{Spring 2017} & Bioprocess Engineering\\
+\textsc{Fall 2016} & Bioprocess Engineering
+\end{longtable}
+
+\vspace{-0.2cm}
+\textbf{Workshop}
+\begin{longtable}{r|p{15.8cm}}
+\textsc{Fall 2019} & A hands-on workshop for image processing and single particle tracking in MATLAB\\ 
+& \textit{Pushkar Lele Lab, Texas A\&M University}\vspace{-0.3cm}
+\end{longtable}
+
+\vspace{-0.15cm}
+\textbf{Graduate students mentored}
+ \begin{longtable}{r|p{15.8cm}}
+
+ 
+\textsc{Jan 2025-} & \href{https://scholar.google.com/citations?user=H028RdIAAAAJ&hl=en}{Gunalan Natesan} \& \href{https://scholar.google.com/citations?user=FsFzs_QAAAAJ&hl=en}{Emma Keeler}, Graduate Students, Yale University\\
+\emph{Now} & \footnotesize{Imaging-based approaches to measure mammalian virus titers, bacterial lineages, and phage-bacteria interactions}\vspace{-0.2cm}
+\end{longtable}
+
+\vspace{-0.23cm}
+\textbf{Undergraduate students mentored}
+ \begin{longtable}{r|p{15.8cm}}
+
+ 
+\textsc{Sep 2024-} & \href{https://www.linkedin.com/in/alexander-williams-07aab9299/}{Alex Williams} \& \href{https://turnerlab.yale.edu/profile/allan-an}{Allan An}, Undergraduate Researchers, Yale University\\
+\emph{Now} & \footnotesize{Interactions between jumbo phages and clinical isolates of \textit{Pseudomonas aeruginosa}}\vspace{-0.2cm}
+\multicolumn{2}{c}{}\\
+
+\textsc{June 2025-} & \href{https://www.linkedin.com/in/robert-targ-2725a71b1/}{Bobby Targ}, Undergraduate Intern, Yale University\\
+\emph{Now} & \footnotesize{Bioinformatics pipelines supporting microbiology assays}\vspace{-0.2cm}
+\multicolumn{2}{c}{}\\
+
+\textsc{Aug 2022-} & \href{https://www.linkedin.com/in/timothy-ward-10b51b22a/}{Timothy Ward}, Undergraduate Researcher, Yale University\\
+\textsc{May 2023} & \footnotesize{Classical bacteriophage adsorption assays. Co-author on \href{https://www.pnas.org/doi/10.1073/pnas.2410905121}{Antani et al. 2024 \textit{PNAS}}}\\
+& \footnotesize{Best Poster Award winner at \href{https://www.yura.yale.edu/yurs}{Yale Undergraduate Research Symposium}, March, 2023}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+ 
+\textsc{Oct 2021-} & \href{https://www.linkedin.com/in/austin-theroux-976b2b128/}{Austen Theroux}, STARS II Science \& Quantitative Reasoning Education Scholar, Yale University\\
+\textsc{Oct 2022} & \footnotesize{Evolution of motile bacteria against a bacteriophage that attaches through the flagellum}\\
+& \footnotesize{Presented a poster about this work at \textit{Microbe} ASM meeting at Washington DC in June, 2022}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\textsc{Dec 2019-} & \href{https://www.linkedin.com/in/anita-sumali/}{Anita Sumali}, Gathright Scholar, Biomedical Engineering, Texas A\&M University\\
+\textsc{Jan 2021} & \footnotesize{Quantitative analysis of the run-reversal motility of \textit{H. pylori}; co-author on \href{https://doi.org/10.7554/eLife.63936}{Antani et al. 2021 \textit{eLife}}}\\
+& \footnotesize{Currently enrolled in EnMed (MEng/MD dual degree program) at Texas Medical Center, Houston (US)}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\textsc{Apr 2017-} & AggiE\_Challenge -- Undergraduate Mentoring, Texas A\&M University\\
+\textsc{Apr 2018}&\footnotesize{Graduate-mentor to a multidisciplinary team of eight undergraduate students using 3D-printing to design scaled-up bacterial models, in order to study the hydrodynamic effects of cell morphology on motility}\\
+
+\end{longtable}
+
+% \vspace{-0.2cm}
+
+
+
+\section{Teaching, Mentoring, \& Management Training}
+ 
+\begin{longtable}{r|p{15.8cm}}
+
+\textsc{Sep 2021-} & \href{}{Auburn University's Preparing Future Faculty Workshop}\\
+\textsc{Dec 2021} & \footnotesize{Interactive workshops consisting panel discussions from faculty and university administrators}
+\multicolumn{2}{c}{}\\
+
+\textsc{Sep 2021} & \href{https://poorvucenter.yale.edu/event/fundamentals-inclusive-teaching}{Fundamentals of Inclusive Teaching}\\ 
+&\textit{\href{https://poorvucenter.yale.edu/}{Poorvu Center: Graduate and Postdoctoral Teaching Development, Yale University}}\\
+& \footnotesize{A 4-part workshop on creating a respectful, supportive, equitable, and transparent classroom environment}\multicolumn{2}{c}{}\\
+
+% \textsc{Jun 2021} & \href{https://www.futurelearn.com/courses/people-management-skills}{People Management Skills} -- Course, Chartered Institute of Personnel and Development, UK
+%  \multicolumn{2}{c}{}\\
+
+\textsc{Aug 2018-} & \href{https://cte.tamu.edu/Graduate-Student-Support/AFF}{Academy for Future Faculty (AFF)}, Center for Teaching Excellence, Texas A\&M University\\
+\textsc{Dec 2019} &\textit{Faculty Mentor: Dr. Micah Green, Texas A\&M University}\\
+& \footnotesize{A program designed for training graduate students as future faculty members, featuring weekly seminars and workshops, and anchored by faculty mentorship} \multicolumn{2}{c}{}\\
+
+\textsc{Jul-} & An Introduction to Evidence-Based Undergraduate STEM Teaching\\
+\textsc{Aug 2019}&\textit{Muti-university Massive Open Online Course from the \href{https://www.cirtl.net/about}{NSF-founded CIRTL network}}\\
+&\footnotesize{Eight-week online course on \href{https://www.edx.org}{edX.org} catering introduction to effective teaching strategies and the research that supports them. Attended local learning community meetings for the course at Texas A\&M University.}\multicolumn{2}{c}{}\\
+
+\textsc{Oct 2019} & Improving Research Mentoring Relationships -- Introduction to Effective Mentorship\\
+&\textit{Center for the Improvement of Mentored Experiences in Research (CIMER)}\\
+&\footnotesize{1-day workshop at Texas A\&M University, conducted by CIMER from University of Wisconsin-Madison}\\
+
+\end{longtable}
+ 
+
+
+\vspace{-0.15cm}
+% \pagebreak
+
+\section{Service, Leadership, \& Management Experience}
+ 
+\begin{longtable}{r|p{15.8cm}}
+
+\textsc{Jul 2025-} & Councilor, \href{https://asm.org/}{American Society for Microbiology Connecticut Valley branch}\\ 
+\textsc{Now}& \footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Organizing, coordinating, and budgeting for microbiology activities (conferences, awards disbursement) serving scientists in Connecticut, Rhode Island, parts of New Hampshire, and parts of Massachusetts
+\item Representing the local branch in strategic meetings at national ASM organization
+\end{itemize}}\vspace{-0.5cm}\multicolumn{2}{c}{}\\
+
+\textsc{Jul 2024-} & Communications Committee Member, \href{https://asm.org/}{American Society for Microbiology}\\ 
+\textsc{Now}& \footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Member of a team making outreach efforts for the organization \href{https://asm.org/}{ASM} with more than 32,000 members worldwide
+\end{itemize}\vspace{-0.3cm}
+}\multicolumn{2}{c}{}\\
+
+\textsc{Jan 2022-} & Communications Committee Manager and Coordinator, \href{https://ypa.yale.edu/}{Yale Postdoctoral Association (YPA)}\\
+\textsc{Jun 2024} & \footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Led and coordinated cross-functional teams (communications, operations) to support 1000+ researchers
+\item Organized a drive for T-shirts and jackets benefiting 500+ postdoctoral scientists across university
+
+\end{itemize}\vspace{-0.3cm}
+}
+ \multicolumn{2}{c}{}\\
+
+
+ \textsc{Oct 2018-} & \href{https://www.chegsatamu.com/copy-of-past-leadership}{Secretary (2018-19) \& Chair (2019-20)}, \href{https://www.chegsatamu.com/chen-gsac}{Chemical Engineering Graduate Student Advisory Council}\\
+\textsc{Aug 2020}&\textit{Artie McFerrin Department of Chemical Engineering, Texas A\&M University}\\
+&\footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Designed the council by-laws as a founding member
+\item Set up channels of communication through surveys and anonymous feedback mechanisms, between grad students and administration in the department
+\item Addressed grad student welfare issues including salary, benefits, mental well-being, work-life balance, student-advisor relationships, facilities, career events, and social events
+ \end{itemize}\vspace{-0.3cm}
+ }
+ \vspace{-0.3cm}
+\multicolumn{2}{c}{}\\
+ 
+ \textsc{Apr 2014-} & Competitions Manager, AZeotropy 2015\\
+\textsc{Mar 2015}&\textit{IIT Bombay's Intercollegiate Chemical Engineering Symposium}\\
+&\footnotesize{
+\begin{itemize}[nosep,leftmargin=1em,labelwidth=*,align=left]\vspace{-0.3cm}
+\item Pioneered a new model-making competition \textit{ChemETimer} based on time-precision
+\item Designed a presentation-based competition \textit{Swaasthya} on engineering-applications to healthcare \item Designed \textit{Cipher}, the online cryptic hunt which received a participation of 400+
+% \item Actualized unconventional chemical engineering quizzing for \textit{Chem-O-Philia}, national level quiz
+ \end{itemize}\vspace{-0.3cm}}\\
+
+ \end{longtable}
+
+
+\vspace{-0.3cm}
+\section{Science Outreach}
+
+\begin{longtable}{r|p{16cm}}
+
+\textsc{Sep 2026} & \href{https://asm.org/articles/policy/2020/october/asm-members-speak-up-for-science-during-hill-day}{ASM Hill Day - Science Advocacy on Capitol Hill}\\ 
+& \footnotesize{Visited Congressional members' offices to advocate for robust federal funding for science and public health} \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\textsc{May 2025} & \href{https://www.journaloflifesciences.org/archives/1561/glowing-viruses-how-strong-is-their-grip.htm}{Glowing Viruses: How Strong is Their Grip?}\\ 
+& \footnotesize{Wrote a summary article explaining the \href{https://www.pnas.org/doi/10.1073/pnas.2410905121}{PNAS 2024 work} on visualizing virus attachment to bacteria} \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\textsc{May 2024} & \href{https://theopenlabs.sites.yale.edu/gallery/flipped-science-fair}{Flipped Science Fair at Yale University}\\ 
+& \footnotesize{Presented a poster about current research topic to middle school students in the New Haven County, CT}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+\textsc{Mar 2023} & \href{https://www.youtube.com/channel/UCRLQDBbrcRNdolXPZKrgwpw/about}{Tiny World for Little Humans: Teaching Quantitative Microscopy to Underserved Youth}\\ 
+
+& \footnotesize{Taught quantitative microscopy through the use of paper microscopes
+(\href{https://foldscope.com/}{foldscope.com}) to middle school students at Fair Haven School, New Haven, CT (USA). Outreach project funded by the \href{https://www.mbl.edu/education/advanced-research-training-courses/mbl-alumni-rocs}{MBL ROCS- Marine Biological Laboratory Regional Outreach and \mbox{Communication in STEM}}.
+ \vspace{-0.2cm}\multicolumn{2}{c}{}\\
+
+
+\textsc{Feb 2022-} & \href{http://lableaks.org/about_us/}{Associate Writer \& Editor, LabLeaks}\\ 
+\textsc{Sep 2022} & \footnotesize{A biweekly mailing list summarizing recent noteworthy scientific articles to the general audience.} \vspace{-0.3cm} \multicolumn{2}{c}{}\\
+
+
+\textsc{Feb 2022} & \href{https://www.youtube.com/channel/UCRLQDBbrcRNdolXPZKrgwpw/about}{Exploring Science for Middle School Students}\\ 
+& \footnotesize{Presented doctoral research topic to middle school children in the New Haven County, Connecticut}\vspace{-0.2cm}\multicolumn{2}{c}{}\\
+ 
+ 
+\textsc{Jul 2020} & \href{https://coronasurveys.org/}{Coronasurveys: Monitoring the Incidence of COVID-19 via Open Surveys}\\ 
+& \footnotesize{Volunteered services as the primary translator of the survey to the Gujarati language.}\\
+
+ \end{longtable}
+
+% \vspace{-0.1cm}
+% \pagebreak
+% \section{References}
+% \begin{longtable}{r|p{17.3cm}}
+
+% & \href{https://medicine.yale.edu/profile/paul_turner/}{Paul Turner, PhD} (Postdoctoral Advisor) <\href{mailto:paul.turner@yale.edu}{paul.turner@yale.edu}>\\ 
+% & Director, Center for Phage Biology \& Therapy; Professor of Ecology \& Evolutionary Biology; Microbiology Faculty.  Yale University, New Haven, CT (USA)\\
+% & Elected member of the National Academy of Sciences\\
+% \multicolumn{2}{c}{} \\
+
+
+
+% & \href{https://engineering.tamu.edu/chemical/profiles/lele-pushkar.html}{Pushkar Lele, PhD} (PhD Advisor) <\href{mailto:plele@tamu.edu}{plele@tamu.edu}>\\
+% & Associate Professor, Department of Chemical Engineering.  Texas A\&M University, College Station, TX (USA)
+% \multicolumn{2}{c}{} \\
+
+
+% & \href{https://www.biol.vt.edu/faculty/scharf/index.html}{Birgit Scharf, PhD} (Collaborator) <\href{mailto:bscharf@vt.edu}{bscharf@vt.edu}>\\
+% & Professor of Biological Sciences, Virginia Tech, Blacksburg, VA (USA)\\
+% & Elected member of the American Academy of Microbiology
+% \multicolumn{2}{c}{} \\
+
+% \end{longtable}
+
+
+
+
+
+% & \href{https://www.bio.tamu.edu/faculty-page-mike-manson/}{Mike Manson, PhD} (Mentor)\\
+% & Professor Emeritus, Department of Biology\\
+% & Texas A\&M University, College Station, TX\\
+% & Email: \href{mailto:mike@bio.tamu.edu}{mike@bio.tamu.edu}
+% \multicolumn{2}{c}{} \\
+
+% % & \href{https://mcdb.yale.edu/people/thierry-emonet}{Thierry Emonet, PhD} (Postdoctoral Advisor)\\
+% % & Professor of Molecular, Cellular, and Developmental Biology\\
+% % & Professor of Physics\\
+% % & Yale University, New Haven, CT\\
+% % & Email: \href{mailto:thierry.emonet@yale.edu}{thierry.emonet@yale.edu}
+% % \multicolumn{2}{c}{} \\
+
+% & \href{https://ottemannlab.ucsc.edu/}{Karen Ottemann, PhD} (Collaborator)\\
+% & Professor of Microbiology and Environmental Toxicology\\
+% & Director, METX and PBSE Graduate programs\\ 
+% & Editor, Infection \& Immunity (IAI) MiniReviews and Covers.\\
+% & University of California, Santa Cruz, CA\\
+% & Email: \href{mailto:ottemann@ucsc.edu}{ottemann@ucsc.edu}\\
+% \multicolumn{2}{c}{} \\
+
+
+% & \href{https://www.locklesslab.com/}{Steve Lockless, PhD} (Doctoral Thesis Committee Member)\\
+% & Associate Professor\\
+% & Department of Biology\\
+% & Texas A\&M University, College Station, TX\\
+% & Email: \href{mailto:lockless@bio.tamu.edu}{lockless@bio.tamu.edu}
+% \multicolumn{2}{c}{} \\
+
+% & \href{https://engineering.tamu.edu/chemical/profiles/ajayaraman.html}{Arul Jayaraman, PhD} (Doctoral Thesis Committee Member, Doctoral Department Head)\\
+% & Professor, Department Head, and Ray B. Nesbitt Endowed Chair\\
+% & Presidential Impact Fellow\\
+% & Artie McFerrin Department of Chemical Engineering\\
+% & Texas A\&M University, College Station, TX\\
+% & Email: \href{mailto:arulj@mail.che.tamu.edu}{arulj@mail.che.tamu.edu}
+% \multicolumn{2}{c}{} \\
+
+
+
+
+\end{document}
